@@ -1,0 +1,12 @@
+# User Stories
+- As an Erasmus student, I want to create a student account.
+- As an Erasmus student, I want to see all my favorited and enrolled events in a single feed.
+- As an Erasmus student, I want to be able to filter my feed based on the date, the type and the faculty of the event and whether it’s paid or free.
+- As an Erasmus student, I want to see more information on the events, such as details, date, price, contacts and enrollment status.
+- As an Erasmus student, I want to have a calendar view with my events.
+- As an Erasmus student, I want to be able to import my events calendar to Google Calendar.
+- As an Erasmus student, I want to have a map view with events and places of interest.
+- As an Erasmus student, I want to create chat groups in which I can talk to other registered students.
+- As an Erasmus student, I want to be notified of events’ news via e-mail or web push.
+- As an Organization, I want to create an organization account.
+- As an Organization, I want to submit new events.
