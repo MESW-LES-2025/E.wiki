@@ -1,4 +1,4 @@
-# User Stories
+# **User Stories**
 - As an Erasmus student, I want to create a student account.
 - As an Erasmus student, I want to see all my favorited and enrolled events in a single feed.
 - As an Erasmus student, I want to be able to filter my feed based on the date, the type and the faculty of the event and whether it’s paid or free.
