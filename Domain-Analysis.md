@@ -26,8 +26,8 @@ It bridges two main groups:
 
 ## **3. Main Relationships**
 
-<img width="1037" height="666" alt="diagram drawio" src="https://github.com/user-attachments/assets/95215603-c1e5-49a6-b916-9ce72c7f9113" />
-rc="https://github.com/user-attachments/assets/4673b4e4-75f2-41c4-9bf1-a4ec8aec6eee" />
+<img width="1038" height="651" alt="drawio uml class diagram" src="https://github.com/user-attachments/assets/d5d83a0e-5c4c-4221-9716-6784ab21178d" />
+
 
 - A **User** can be either a **Student** or an **Organizer**.
 
