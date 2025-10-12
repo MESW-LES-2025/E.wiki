@@ -28,6 +28,8 @@ It bridges two main groups:
 
 <img width="1038" height="651" alt="drawio uml class diagram" src="https://github.com/user-attachments/assets/d5d83a0e-5c4c-4221-9716-6784ab21178d" />
 
+[Diagram Link (Editable)](https://drive.google.com/file/d/1p9oTdsFEC8CorWU4eH1mjg18cLkAI-s6/view?usp=sharing)
+
 
 - A **User** can be either a **Student** or an **Organizer**.
 
