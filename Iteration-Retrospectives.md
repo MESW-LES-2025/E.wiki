@@ -9,34 +9,43 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 >
 > For more information, see [www.scrum.org](https://www.scrum.org/resources/what-is-a-sprint-retrospective).
 
-## 06-11-2025 [I- teration 1](https://github.com/orgs/MESW-LES-2025/projects/5/views/1)
+## 06-11-2025 [- Iteration 1](https://github.com/orgs/MESW-LES-2025/projects/5/views/1)
 
-| Category                     | Notes |
-|-------------------------------|-------|
-| What went well               |       |
-| What could be improved       |       |
-| Action items for next Sprint |       |
+| Contributor | What went well | What could be improved | Action items for next Sprint |
+|-------------|----------------|------------------------|------------------------------|
+|   Afonso    |                |                        |                              |
+|   Eduardo   |                |                        |                              |
+|   Gustavo   |                |                        |                              |
+|    Pedro    |                |                        |                              |
+|    Petra    |                |                        |                              |
 
 ## 20-11-2025 [- Iteration 2](https://github.com/orgs/MESW-LES-2025/projects/5/views/8)
 
-| Category                     | Notes |
-|-------------------------------|-------|
-| What went well               |       |
-| What could be improved       |       |
-| Action items for next Sprint |       |
+| Contributor | What went well | What could be improved | Action items for next Sprint |
+|-------------|----------------|------------------------|------------------------------|
+|   Afonso    |                |                        |                              |
+|   Eduardo   |                |                        |                              |
+|   Gustavo   |                |                        |                              |
+|    Pedro    |                |                        |                              |
+|    Petra    |                |                        |                              |
 
 ## 04-12-2025 [- Iteration 3](https://github.com/orgs/MESW-LES-2025/projects/5/views/9)
 
-| Category                     | Notes |
-|-------------------------------|-------|
-| What went well               |       |
-| What could be improved       |       |
-| Action items for next Sprint |       |
+| Contributor | What went well | What could be improved | Action items for next Sprint |
+|-------------|----------------|------------------------|------------------------------|
+|   Afonso    |                |                        |                              |
+|   Eduardo   |                |                        |                              |
+|   Gustavo   |                |                        |                              |
+|    Pedro    |                |                        |                              |
+|    Petra    |                |                        |                              |
+
 
 ## 18-12-2025 [- Iteration 4](https://github.com/orgs/MESW-LES-2025/projects/5/views/10)
 
-| Category                     | Notes |
-|-------------------------------|-------|
-| What went well               |       |
-| What could be improved       |       |
-| Action items for next Sprint |       |
+| Contributor | What went well | What could be improved | Action items for next Sprint |
+|-------------|----------------|------------------------|------------------------------|
+|   Afonso    |                |                        |                              |
+|   Eduardo   |                |                        |                              |
+|   Gustavo   |                |                        |                              |
+|    Pedro    |                |                        |                              |
+|    Petra    |                |                        |                              |
