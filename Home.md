@@ -6,4 +6,3 @@
 
 ## **Work Items**
 - [Epics](Epics)
-- [User Stories](User-Stories)
