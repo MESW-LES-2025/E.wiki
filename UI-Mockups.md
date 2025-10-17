@@ -14,7 +14,7 @@ Mockups of the UI webpages.
 
 ### **Event Catalogue**
 
-### **Popular Events**
+### **Trending Events**
 obs: I believe this could be just a sort variable in the catalogue page
 
 ### **Event Detail**
