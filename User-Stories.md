@@ -15,39 +15,39 @@
 # Erasmus Porto Platform – User Stories and Acceptance Tests
 ## Summary Table
 
-ID | Category | Short Title
--- | -- | --
-[US-UM-01](#us-um-01-account-registration) | [User Management](#user-management) | Account Registration
-[US-UM-02](#us-um-02-user-login) | [User Management](#user-management) | User Login
-[US-UM-03](#us-um-03-profile-setup--interests) | [User Management](#user-management) | Profile Setup & Interests
-[US-UM-04](#us-um-04-profile-editing) | [User Management](#user-management) | Profile Editing
-[US-UM-05](#us-um-05-password-reset) | [User Management](#user-management) | Password Reset
-[US-ED-01](#us-ed-01-browse-events) | [Event Discovery](#event-discovery) | Browse Events
-[US-ED-02](#us-ed-02-view-event-details) | [Event Discovery](#event-discovery) | View Event Details
-[US-ED-03](#us-ed-03-rsvp-to-event) | [Event Discovery](#event-discovery) | RSVP to Event
-[US-ED-04](#us-ed-04-view-popular-events) | [Event Discovery](#event-discovery) | View Popular Events
-[US-FS-01](#us-fs-01-filter-by-category) | [Search & Filters](#event-filtering-search--maps) | Filter by Category
-[US-FS-02](#us-fs-02-filter-by-date) | [Search & Filters](#event-filtering-search--maps) | Filter by Date
-[US-FS-03](#us-fs-03-keyword-search) | [Search & Filters](#event-filtering-search--maps) | Keyword Search
-[US-FS-04](#us-fs-04-map-view-of-events) | [Search & Filters](#event-filtering-search--maps) | Map View of Events
-[US-NT-01](#us-nt-01-new-event-alerts) | [Notifications](#notifications--alerts) | New Event Alerts
-[US-NT-02](#us-nt-02-event-reminder-alerts) | [Notifications](#notifications--alerts) | Event Reminder Alerts
-[US-NT-03](#us-nt-03-event-change-alerts) | [Notifications](#notifications--alerts) | Event Change Alerts
-[US-NT-04](#us-nt-04-notification-preferences) | [Notifications](#notifications--alerts) | Notification Preferences
-[US-CI-01](#us-ci-01-google-calendar-linkage) | [Calendar Integration](#calendar-integration) | Google Calendar Linkage
-[US-CI-02](#us-ci-02-add-event-to-calendar) | [Calendar Integration](#calendar-integration) | Add Event to Calendar
-[US-CI-03](#us-ci-03-auto-sync-to-calendar) | [Calendar Integration](#calendar-integration) | Auto Sync to Calendar
-[US-OR-01](#us-or-01-create-event) | [Organizer Tools](#organizer-tools) | Create Event
-[US-OR-02](#us-or-02-edit-event) | [Organizer Tools](#organizer-tools) | Edit Event
-[US-OR-03](#us-or-03-cancel-event) | [Organizer Tools](#organizer-tools) | Cancel Event
-[US-OR-04](#us-or-04-manage-attendance) | [Organizer Tools](#organizer-tools) | Manage Attendance
-[US-FL-01](#us-fl-01-follow-organizer) | [Social & Following](#social--following) | Follow Organizer
-[US-FL-02](#us-fl-02-follow-other-student) | [Social & Following](#social--following) | Follow Other Student
-[US-FL-03](#us-fl-03-followed-events-feed) | [Social & Following](#social--following) | Followed Events Feed
-[US-ML-01](#us-ml-01-multilingual-interface) | [Multilingual](#multilingual-support) | Multilingual Interface
-[US-FE-01](#us-fe-01-personalized-recommendations) | [Future Enhancements](#future-enhancements) | Personalized Recommendations
-[US-FE-02](#us-fe-02-ai-event-assistant) | [Future Enhancements](#future-enhancements) | AI Event Assistant
-[US-FE-03](#us-fe-03-automated-translation) | [Future Enhancements](#future-enhancements) | Automated Translation
+ID | Category | Short Title | Issue Link | Mockup
+-- | -- | -- | -- | --
+[US-UM-01](#us-um-01-account-registration) | [User Management](#user-management) | Account Registration | - | - 
+[US-UM-02](#us-um-02-user-login) | [User Management](#user-management) | User Login | - | - 
+[US-UM-03](#us-um-03-profile-setup--interests) | [User Management](#user-management) | Profile Setup & Interests | - | - 
+[US-UM-04](#us-um-04-profile-editing) | [User Management](#user-management) | Profile Editing | - | - 
+[US-UM-05](#us-um-05-password-reset) | [User Management](#user-management) | Password Reset | - | - 
+[US-ED-01](#us-ed-01-browse-events) | [Event Discovery](#event-discovery) | Browse Events | - | - 
+[US-ED-02](#us-ed-02-view-event-details) | [Event Discovery](#event-discovery) | View Event Details | - | - 
+[US-ED-03](#us-ed-03-rsvp-to-event) | [Event Discovery](#event-discovery) | RSVP to Event | - | - 
+[US-ED-04](#us-ed-04-view-popular-events) | [Event Discovery](#event-discovery) | View Popular Events | - | - 
+[US-FS-01](#us-fs-01-filter-by-category) | [Search & Filters](#event-filtering-search--maps) | Filter by Category | - | - 
+[US-FS-02](#us-fs-02-filter-by-date) | [Search & Filters](#event-filtering-search--maps) | Filter by Date | - | - 
+[US-FS-03](#us-fs-03-keyword-search) | [Search & Filters](#event-filtering-search--maps) | Keyword Search | - | - 
+[US-FS-04](#us-fs-04-map-view-of-events) | [Search & Filters](#event-filtering-search--maps) | Map View of Events | - | - 
+[US-NT-01](#us-nt-01-new-event-alerts) | [Notifications](#notifications--alerts) | New Event Alerts | - | - 
+[US-NT-02](#us-nt-02-event-reminder-alerts) | [Notifications](#notifications--alerts) | Event Reminder Alerts | - | - 
+[US-NT-03](#us-nt-03-event-change-alerts) | [Notifications](#notifications--alerts) | Event Change Alerts | - | - 
+[US-NT-04](#us-nt-04-notification-preferences) | [Notifications](#notifications--alerts) | Notification Preferences | - | - 
+[US-CI-01](#us-ci-01-google-calendar-linkage) | [Calendar Integration](#calendar-integration) | Google Calendar Linkage | - | - 
+[US-CI-02](#us-ci-02-add-event-to-calendar) | [Calendar Integration](#calendar-integration) | Add Event to Calendar | - | - 
+[US-CI-03](#us-ci-03-auto-sync-to-calendar) | [Calendar Integration](#calendar-integration) | Auto Sync to Calendar | - | - 
+[US-OR-01](#us-or-01-create-event) | [Organizer Tools](#organizer-tools) | Create Event | - | - 
+[US-OR-02](#us-or-02-edit-event) | [Organizer Tools](#organizer-tools) | Edit Event | - | - 
+[US-OR-03](#us-or-03-cancel-event) | [Organizer Tools](#organizer-tools) | Cancel Event | - | - 
+[US-OR-04](#us-or-04-manage-attendance) | [Organizer Tools](#organizer-tools) | Manage Attendance | - | - 
+[US-FL-01](#us-fl-01-follow-organizer) | [Social & Following](#social--following) | Follow Organizer | - | - 
+[US-FL-02](#us-fl-02-follow-other-student) | [Social & Following](#social--following) | Follow Other Student | - | - 
+[US-FL-03](#us-fl-03-followed-events-feed) | [Social & Following](#social--following) | Followed Events Feed | - | - 
+[US-ML-01](#us-ml-01-multilingual-interface) | [Multilingual](#multilingual-support) | Multilingual Interface | - | - 
+[US-FE-01](#us-fe-01-personalized-recommendations) | [Future Enhancements](#future-enhancements) | Personalized Recommendations | - | - 
+[US-FE-02](#us-fe-02-ai-event-assistant) | [Future Enhancements](#future-enhancements) | AI Event Assistant | - | - 
+[US-FE-03](#us-fe-03-automated-translation) | [Future Enhancements](#future-enhancements) | Automated Translation | - | - 
 
 ## User Management
 
