@@ -17,42 +17,41 @@
 
 ID | Category | Short Title
 -- | -- | --
-US-UM-01 | User Management | Account Registration
-US-UM-02 | User Management | User Login
-US-UM-03 | User Management | Profile Setup & Interests
-US-UM-04 | User Management | Profile Editing
-US-UM-05 | User Management | Password Reset
-US-ED-01 | Event Discovery | Browse Events
-US-ED-02 | Event Discovery | View Event Details
-US-ED-03 | Event Discovery | RSVP to Event
-US-ED-04 | Event Discovery | View Popular Events
-US-FS-01 | Search & Filters | Filter by Category
-US-FS-02 | Search & Filters | Filter by Date
-US-FS-03 | Search & Filters | Keyword Search
-US-FS-04 | Search & Filters | Map View of Events
-US-NT-01 | Notifications | New Event Alerts
-US-NT-02 | Notifications | Event Reminder Alerts
-US-NT-03 | Notifications | Event Change Alerts
-US-NT-04 | Notifications | Notification Preferences
-US-CI-01 | Calendar Integration | Google Calendar Linkage
-US-CI-02 | Calendar Integration | Add Event to Calendar
-US-CI-03 | Calendar Integration | Auto Sync to Calendar
-US-OR-01 | Organizer Tools | Create Event
-US-OR-02 | Organizer Tools | Edit Event
-US-OR-03 | Organizer Tools | Cancel Event
-US-OR-04 | Organizer Tools | Manage Attendance
-US-FL-01 | Social & Following | Follow Organizer
-US-FL-02 | Social & Following | Follow Other Student
-US-FL-03 | Social & Following | Followed Events Feed
-US-ML-01 | Multilingual | Multilingual Interface
-US-FE-01 | Future Enhancements | Personalized Recommendations
-US-FE-02 | Future Enhancements | AI Event Assistant
-US-FE-03 | Future Enhancements | Automated Translation
+[US-UM-01](#us-um-01-account-registration) | [User Management](#user-management) | Account Registration
+[US-UM-02](#us-um-02-user-login) | [User Management](#user-management) | User Login
+[US-UM-03](#us-um-03-profile-setup--interests) | [User Management](#user-management) | Profile Setup & Interests
+[US-UM-04](#us-um-04-profile-editing) | [User Management](#user-management) | Profile Editing
+[US-UM-05](#us-um-05-password-reset) | [User Management](#user-management) | Password Reset
+[US-ED-01](#us-ed-01-browse-events) | [Event Discovery](#event-discovery) | Browse Events
+[US-ED-02](#us-ed-02-view-event-details) | [Event Discovery](#event-discovery) | View Event Details
+[US-ED-03](#us-ed-03-rsvp-to-event) | [Event Discovery](#event-discovery) | RSVP to Event
+[US-ED-04](#us-ed-04-view-popular-events) | [Event Discovery](#event-discovery) | View Popular Events
+[US-FS-01](#us-fs-01-filter-by-category) | [Search & Filters](#event-filtering-search--maps) | Filter by Category
+[US-FS-02](#us-fs-02-filter-by-date) | [Search & Filters](#event-filtering-search--maps) | Filter by Date
+[US-FS-03](#us-fs-03-keyword-search) | [Search & Filters](#event-filtering-search--maps) | Keyword Search
+[US-FS-04](#us-fs-04-map-view-of-events) | [Search & Filters](#event-filtering-search--maps) | Map View of Events
+[US-NT-01](#us-nt-01-new-event-alerts) | [Notifications](#notifications--alerts) | New Event Alerts
+[US-NT-02](#us-nt-02-event-reminder-alerts) | [Notifications](#notifications--alerts) | Event Reminder Alerts
+[US-NT-03](#us-nt-03-event-change-alerts) | [Notifications](#notifications--alerts) | Event Change Alerts
+[US-NT-04](#us-nt-04-notification-preferences) | [Notifications](#notifications--alerts) | Notification Preferences
+[US-CI-01](#us-ci-01-google-calendar-linkage) | [Calendar Integration](#calendar-integration) | Google Calendar Linkage
+[US-CI-02](#us-ci-02-add-event-to-calendar) | [Calendar Integration](#calendar-integration) | Add Event to Calendar
+[US-CI-03](#us-ci-03-auto-sync-to-calendar) | [Calendar Integration](#calendar-integration) | Auto Sync to Calendar
+[US-OR-01](#us-or-01-create-event) | [Organizer Tools](#organizer-tools) | Create Event
+[US-OR-02](#us-or-02-edit-event) | [Organizer Tools](#organizer-tools) | Edit Event
+[US-OR-03](#us-or-03-cancel-event) | [Organizer Tools](#organizer-tools) | Cancel Event
+[US-OR-04](#us-or-04-manage-attendance) | [Organizer Tools](#organizer-tools) | Manage Attendance
+[US-FL-01](#us-fl-01-follow-organizer) | [Social & Following](#social--following) | Follow Organizer
+[US-FL-02](#us-fl-02-follow-other-student) | [Social & Following](#social--following) | Follow Other Student
+[US-FL-03](#us-fl-03-followed-events-feed) | [Social & Following](#social--following) | Followed Events Feed
+[US-ML-01](#us-ml-01-multilingual-interface) | [Multilingual](#multilingual-support) | Multilingual Interface
+[US-FE-01](#us-fe-01-personalized-recommendations) | [Future Enhancements](#future-enhancements) | Personalized Recommendations
+[US-FE-02](#us-fe-02-ai-event-assistant) | [Future Enhancements](#future-enhancements) | AI Event Assistant
+[US-FE-03](#us-fe-03-automated-translation) | [Future Enhancements](#future-enhancements) | Automated Translation
 
 ## User Management
 
 ### US-UM-01: Account Registration
-#### User Story
 As a new Erasmus student, I want to create a personal account on the platform using email or social login so that I can personalize my experience and RSVP to events.
 #### Acceptance Criteria
 - Given a student fills in valid details on the registration form, when they submit the form, then a new account is created and they are logged in or redirected to their dashboard.
@@ -60,8 +59,6 @@ As a new Erasmus student, I want to create a personal account on the platform us
 - Given a student chooses an external provider (e.g. Google/Facebook), when the OAuth flow completes successfully, then an account is created and linked to that provider.
 
 ### US-UM-02: User Login
-
-#### User Story
 As a registered Erasmus student, I want to log in to the platform with my credentials so that I can access my saved events and personalized features.
 #### Acceptance Criteria
 - Given a student enters a valid email/username and password, when they click “Log In”, then they gain access and are redirected to the dashboard.
@@ -69,7 +66,7 @@ As a registered Erasmus student, I want to log in to the platform with my creden
 - Given a student has enabled “Remember Me”, when they return to the platform, then they remain logged in until they log out manually.
 
 ### US-UM-03: Profile Setup & Interests
-#### User Story
+
 As a just registered Erasmus student, I want to complete my profile with personal info and interests so that I can receive relevant event recommendations.
 #### Acceptance Criteria
 - Given a student has a new account, when they access the profile setup page and enter additional details and interests, then their profile is saved and marked complete.
@@ -77,14 +74,12 @@ As a just registered Erasmus student, I want to complete my profile with persona
 - Given a student submits invalid or incomplete data, when they try to save, then the system highlights the errors and prevents saving.
 
 ### US-UM-04: Profile Editing
-#### User Story
 As an Erasmus student, I want to edit my profile information and preferences at any time so that my details and interests remain up to date.
 #### Acceptance Criteria
 - Given a student is logged in, when they access their settings and update fields, then the changes are immediately saved and reflected.
 - Given a student submits an invalid profile update (e.g. unsupported image, missing required fields), when they try to save, then an appropriate error is shown and the data is not saved.
 
 ### US-UM-05: Password Reset
-#### User Story
 As a registered Erasmus student who forgot their password, I want to reset my password securely so that I can regain access to my account.
 #### Acceptance Criteria
 - Given a student clicks “Forgot Password” and submits their email, when the email exists in the system, then a reset link is sent.
@@ -95,7 +90,6 @@ As a registered Erasmus student who forgot their password, I want to reset my pa
 ## Event Discovery
 
 ### US-ED-01: Browse Events
-#### User Story
 As an Erasmus student, I want to browse a list of all upcoming events in Porto so that I can discover what activities are available and choose events to attend.
 #### Acceptance Criteria
 - Given a student visits the main events page, when they load the interface, then a list of upcoming events in Porto is shown sorted by date (soonest first).
@@ -104,7 +98,6 @@ As an Erasmus student, I want to browse a list of all upcoming events in Porto s
 - Given there are no upcoming events, when the student accesses the page, then a friendly message (“No events available”) is shown.
 
 ### US-ED-02: View Event Details
-#### User Story
 As an Erasmus student, I want to view detailed information about a specific event so that I can decide whether I want to attend it.
 #### Acceptance Criteria
 - Given a student sees the event list, when they click on an event, then they are taken to the Event Details page with full info (title, description, time, location, map, organizer, and RSVP count).
@@ -112,7 +105,6 @@ As an Erasmus student, I want to view detailed information about a specific even
 - Given an event was canceled or changed, when the student views its details, then the current status or update is clearly shown.
 
 ### US-ED-03: RSVP to Event
-#### User Story
 As an Erasmus student, I want to RSVP to an event so that I can reserve a spot and receive updates and reminders.
 #### Acceptance Criteria
 - Given a student is logged in and viewing an event, when they click “RSVP/Join”, then the system records their RSVP and updates the attendance count.
@@ -121,7 +113,6 @@ As an Erasmus student, I want to RSVP to an event so that I can reserve a spot a
 - Given a student has RSVPed, when the event changes or gets close, then they receive relevant updates and it appears in their “My Events” list.
 
 ### US-ED-04: View Popular Events
-#### User Story
 As an Erasmus student, I want to view the most popular or trending events so that I can find exciting ones that many others are attending.
 #### Acceptance Criteria
 - Given the student accesses the main or "Trending" section, when it loads, then popular upcoming events are highlighted based on views or RSVPs.
@@ -132,7 +123,6 @@ As an Erasmus student, I want to view the most popular or trending events so tha
 ## Event Filtering, Search & Maps
 
 ### US-FS-01: Filter by Category
-#### User Story
 As an Erasmus student, I want to filter events by category or type so that I can quickly find events that match my specific interests.
 #### Acceptance Criteria
 - Given the student is on the events listing page, when they view the available categories, then filter options like "Party", "Cultural", "Sports", etc., are presented as checkboxes or tabs.
@@ -141,7 +131,6 @@ As an Erasmus student, I want to filter events by category or type so that I can
 - Given the filter is removed or changed, when the page reloads, then the full or new filtered results are displayed.
 
 ### US-FS-02: Filter by Date
-#### User Story
 As an Erasmus student, I want to filter events by date or date range so that I can find events happening on the days I’m available.
 #### Acceptance Criteria
 - Given the student is on the events page, when they use the date picker or quick filters like "Today", "Tomorrow", or "This Week", then the list updates to show only events within that time frame.
@@ -149,7 +138,6 @@ As an Erasmus student, I want to filter events by date or date range so that I c
 - Given the student clears the date filter, when the page reloads, then all upcoming events are shown again.
 
 ### US-FS-03: Keyword Search
-#### User Story
 As an Erasmus student, I want to search for events by keywords so that I can find specific events or themes that interest me.
 #### Acceptance Criteria
 - Given a student sees a search bar on the events page, when they type a keyword (e.g. “music”, “surfing”) and hit search, then the event list is filtered to show only events matching the title, description, or tags.
@@ -158,7 +146,6 @@ As an Erasmus student, I want to search for events by keywords so that I can fin
 - Given the search input is cleared, when the student resets the search, then the full or filtered list is restored.
 
 ### US-FS-04: Map View of Events
-#### User Story
 As an Erasmus student, I want to view upcoming events on a map of Porto so that I can easily find events near my location.
 #### Acceptance Criteria
 - Given the student is on the events page, when they toggle to map view, then a map of Porto is displayed with pins for each upcoming event.
@@ -171,7 +158,6 @@ As an Erasmus student, I want to view upcoming events on a map of Porto so that 
 ## Notifications & Alerts
 
 ### US-NT-01: New Event Alerts
-#### User Story
 As an Erasmus student, I want to receive a notification when new events are posted that match my interests or follows so that I stay informed about new opportunities without constantly checking the app.
 #### Acceptance Criteria
 - Given a new event is created in a category the student follows or by an organizer they follow, when the event is published, then the student receives a notification about it (e.g. “New Event: Language Exchange Meetup this Friday”).
@@ -180,7 +166,6 @@ As an Erasmus student, I want to receive a notification when new events are post
 - Given the student clicks on a notification, when the event details page loads, then they are taken directly to that specific event’s page.
 
 ### US-NT-02: Event Reminder Alerts
-#### User Story
 As an Erasmus student, I want to get reminders about events I plan to attend so that I don’t accidentally miss events I was interested in.
 #### Acceptance Criteria
 - Given a student has RSVP’d to an event, when the event date approaches, then the platform sends a reminder notification (typically the day before and/or a few hours before).
@@ -189,7 +174,6 @@ As an Erasmus student, I want to get reminders about events I plan to attend so 
 - Given multiple events are scheduled, when each one nears, then reminders are sent separately for each.
 
 ### US-NT-03: Event Change Alerts
-#### User Story
 As an Erasmus student, I want to be notified if an event I’m interested in changes or is canceled so that I can adjust my plans if event details change unexpectedly.
 #### Acceptance Criteria
 - Given a student RSVP’d or marked interest in an event, when the event is updated or canceled, then the student receives a notification outlining the change (e.g. "Venue changed" or "Event canceled").
@@ -198,7 +182,6 @@ As an Erasmus student, I want to be notified if an event I’m interested in cha
 - Given the change affects key fields (like time or location), when the change is made, then an alert is sent immediately to all interested attendees.
 
 ### US-NT-04: Notification Preferences
-#### User Story
 As an Erasmus student, I want to customize which notifications I receive and how I receive them so that I only get relevant alerts in my preferred channel and avoid being spammed.
 #### Acceptance Criteria
 - Given the student visits their profile/settings page, when they view the notification preferences section, then toggle options for various types of alerts (e.g. new events, reminders, updates) are shown.
@@ -210,7 +193,6 @@ As an Erasmus student, I want to customize which notifications I receive and how
 ## Calendar Integration
 
 ### US-CI-01: Google Calendar Linkage
-#### User Story
 As an Erasmus student, I want to connect my Google Calendar account with the Erasmus Porto platform so that I can sync events I’m attending with my personal calendar and avoid scheduling conflicts.
 #### Acceptance Criteria
 - Given a student is in their account settings, when they click “Connect Google Calendar” and successfully complete the OAuth flow, then their platform account is linked and a confirmation is shown.
@@ -218,7 +200,6 @@ As an Erasmus student, I want to connect my Google Calendar account with the Era
 - Given the account is linked, when the system needs to add or view events, then it uses the stored authentication token securely.
 
 ### US-CI-02: Add Event to Calendar
-#### User Story
 As an Erasmus student, I want to add a specific event to my Google Calendar with one click so that I can easily remember event details and see it on my personal schedule.
 #### Acceptance Criteria
 - Given a student is viewing an event detail page and their Google Calendar is linked, when they click “Add to Calendar”, then the event is added with correct title, time, location, and description.
@@ -226,7 +207,6 @@ As an Erasmus student, I want to add a specific event to my Google Calendar with
 - Given the API call fails during the add action, when an error occurs, then a failure message is shown (e.g. "Could not add event to Google Calendar").
 
 ### US-CI-03: Auto Sync to Calendar
-#### User Story
 As an Erasmus student, I want to automatically sync all events I RSVP to into my Google Calendar so that my calendar stays up-to-date with my event plans without manual effort.
 #### Acceptance Criteria
 - Given Google Calendar is connected, when the student enables “Auto-sync my events to calendar”, then all future RSVP’d events are added automatically.
@@ -238,7 +218,6 @@ As an Erasmus student, I want to automatically sync all events I RSVP to into my
 ## Organizer Tools
 
 ### US-OR-01: Create Event
-#### User Story
 As an event organizer, I want to post a new event with all necessary details so that Erasmus students can learn about and join my event.
 #### Acceptance Criteria
 - Given an organizer accesses the “Create Event” form, when they submit valid title, date/time, location, and other required fields, then a new event is created and published.
@@ -246,7 +225,6 @@ As an event organizer, I want to post a new event with all necessary details so 
 - Given the event is successfully created, when it goes live, then the organizer sees a confirmation and interested students receive a notification if subscribed.
 
 ### US-OR-02: Edit Event
-#### User Story
 As an event organizer, I want to update details of an event I have created so that I can correct information or make changes and keep participants informed.
 #### Acceptance Criteria
 - Given the organizer views one of their events, when they click “Edit” and submit updated details, then the changes are saved and reflected in the event listing.
@@ -254,7 +232,6 @@ As an event organizer, I want to update details of an event I have created so th
 - Given the organizer removes required info or enters invalid values, when they try to save, then the form highlights the issue and prevents saving.
 
 ### US-OR-03: Cancel Event
-#### User Story
 As an event organizer, I want to cancel an event that I previously scheduled so that students are informed of the cancellation and do not attend a called-off event.
 #### Acceptance Criteria
 - Given an organizer wants to cancel an event, when they confirm cancellation via a dedicated button, then the event is marked as “Canceled” and students are notified.
@@ -262,7 +239,6 @@ As an event organizer, I want to cancel an event that I previously scheduled so 
 - Given the organizer wants to explain the reason, when they provide a cancellation note, then the message appears in the event and notification.
 
 ### US-OR-04: Manage Attendance
-#### User Story
 As an event organizer, I want to view and manage the list of attendees for my event, including any capacity limits so that I can gauge attendance, communicate if needed, and enforce event size limits.
 #### Acceptance Criteria
 - Given the organizer views their event dashboard, when they open the attendee list, then they see all RSVP’d students along with names and optional profile links.
@@ -275,7 +251,6 @@ As an event organizer, I want to view and manage the list of attendees for my ev
 ## Social & Following
 
 ### US-FL-01: Follow Organizer
-#### User Story
 As an Erasmus student, I want to follow a specific event organizer so that I can easily keep track of new events from organizers I like (e.g. ESN Porto or a frequent host).
 #### Acceptance Criteria
 - Given the student is on an organizer’s profile or event page, when they click the "Follow Organizer" button, then the organizer is added to their followed list and the button updates to show "Following".
@@ -284,7 +259,6 @@ As an Erasmus student, I want to follow a specific event organizer so that I can
 - Given the student clicks "Unfollow" on an organizer they follow, then that organizer is removed from their followed list and no further updates are received.
 
 ### US-FL-02: Follow Other Student
-#### User Story
 As an Erasmus student, I want to follow another student/user on the platform so that I can discover events through friends or peers with similar interests.
 #### Acceptance Criteria
 - Given a student profile is visible, when a student clicks the "Follow" button, then the user is added to their following list.
@@ -293,7 +267,6 @@ As an Erasmus student, I want to follow another student/user on the platform so 
 - Given the student clicks "Unfollow", then the user is removed from the following list and activity updates are no longer shown.
 
 ### US-FL-03: Followed Events Feed
-#### User Story
 As an Erasmus student, I want to view a feed of events and activities based on the organizers and people I follow so that I have a personalized view of what's happening.
 #### Acceptance Criteria
 - Given the student opens the "My Feed" or "Following" page, when they have followed users or organizers, then the feed shows relevant activity like RSVPs and new events.
@@ -305,7 +278,6 @@ As an Erasmus student, I want to view a feed of events and activities based on t
 ## Multilingual Support
 
 ### US-ML-01: Multilingual Interface
-#### User Story
 As an international Erasmus student, I want to use the platform in multiple languages (e.g. English or Portuguese) so that I can navigate and read content in a language I’m most comfortable with.
 #### Acceptance Criteria
 - Given the student is using the app, when they select a language from the language dropdown, then the entire interface updates to reflect the selected language.
@@ -316,7 +288,6 @@ As an international Erasmus student, I want to use the platform in multiple lang
 ## Future Enhancements
 
 ### US-FE-01: Personalized Recommendations
-#### User Story
 As an Erasmus student, I want to receive personalized event recommendations based on my profile and behavior so that I can discover new events I might like without having to search manually.
 #### Acceptance Criteria
 - Given the student has a completed profile or event history, when they visit the recommendations page, then they see a list of suggested events tailored to their interests.
@@ -324,7 +295,6 @@ As an Erasmus student, I want to receive personalized event recommendations base
 - Given the student frequently skips or attends certain categories, when they continue using the platform, then future recommendations adapt accordingly.
 
 ### US-FE-02: AI Event Assistant
-#### User Story
 As an Erasmus student, I want to ask a chatbot or AI assistant for help finding events or answering questions so that I can quickly get event suggestions or information in a conversational way.
 #### Acceptance Criteria
 - Given the student clicks the chat icon, when they ask about event suggestions (e.g. “What’s on this weekend?”), then the assistant responds with relevant events and links.
@@ -333,7 +303,6 @@ As an Erasmus student, I want to ask a chatbot or AI assistant for help finding 
 - Given the user is browsing in a supported language, when they interact with the assistant, then responses are delivered in that same language.
 
 ### US-FE-03: Automated Translation
-#### User Story
 As an Erasmus student, I want to read event descriptions in my preferred language even if they were written in another language so that language barriers are reduced and I can understand all event details.
 #### Acceptance Criteria
 - Given the user views an event with content in another language, when they click the "Translate" button, then the translated text appears beneath or replaces the original.
