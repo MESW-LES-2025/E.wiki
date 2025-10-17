@@ -1,4 +1,29 @@
 Mockups of the UI webpages.
 
-### **Homepage**
+### **Landing Page**
+
+### **Sign Up**
+
+### **Login**
+
+### **Profile Edition**
+
+### **Password Reset**
+
+### **User Feed**
+
+### **Event Catalogue**
+
+### **Popular Events**
+obs: I believe this could be just a sort variable in the catalogue page
+
+### **Event Detail**
+
+### **Event Creation**
+
+### **Event Edition**
+
+### **Notifications Page**
+
+### **Notification Settings**
 
