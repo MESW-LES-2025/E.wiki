@@ -6,7 +6,7 @@ Mockups of the UI webpages.
 
 ### **Login**
 
-### **Profile Edition**
+### **Profile Visualization & Edition**
 
 ### **Password Reset**
 
