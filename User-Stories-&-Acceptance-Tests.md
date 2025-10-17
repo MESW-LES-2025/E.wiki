@@ -16,7 +16,7 @@
 
 ID | Category | Short Title | Issue Link | Mockup
 -- | -- | -- | -- | --
-[US-UM-01](#us-um-01-account-registration) | [User Management](#user-management) | Account Registration | - | - 
+[US-UM-01](#us-um-01-account-registration) | [User Management](#user-management) | Account Registration | - | [Sign Up](### **Sign Up**) 
 [US-UM-02](#us-um-02-user-login) | [User Management](#user-management) | User Login | - | - 
 [US-UM-03](#us-um-03-profile-setup--interests) | [User Management](#user-management) | Profile Setup & Interests | - | - 
 [US-UM-04](#us-um-04-profile-editing) | [User Management](#user-management) | Profile Editing | - | - 
