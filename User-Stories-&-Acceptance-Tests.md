@@ -24,7 +24,7 @@ ID | Category | Short Title | Issue Link | Mockup
 [US-ED-01](#us-ed-01-browse-events) | [Event Discovery](#event-discovery) | Browse Events | - | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
 [US-ED-02](#us-ed-02-view-event-details) | [Event Discovery](#event-discovery) | View Event Details | - | [Event Detail](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-detail) 
 [US-ED-03](#us-ed-03-rsvp-to-event) | [Event Discovery](#event-discovery) | RSVP to Event | - | [Event Detail](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-detail)  
-[US-ED-04](#us-ed-04-view-popular-events) | [Event Discovery](#event-discovery) | View Popular Events | - | [Trending Events](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#trending-events) 
+[US-ED-04](#us-ed-04-view-popular-events) | [Event Discovery](#event-discovery) | View Popular Events | - | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
 [US-FS-01](#us-fs-01-filter-by-category) | [Search & Filters](#event-filtering-search--maps) | Filter by Category | - | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
 [US-FS-02](#us-fs-02-filter-by-date) | [Search & Filters](#event-filtering-search--maps) | Filter by Date | - | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
 [US-FS-03](#us-fs-03-keyword-search) | [Search & Filters](#event-filtering-search--maps) | Keyword Search | - | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
@@ -39,14 +39,14 @@ ID | Category | Short Title | Issue Link | Mockup
 [US-OR-01](#us-or-01-create-event) | [Organizer Tools](#organizer-tools) | Create Event | - | [Event Creation](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-creation) 
 [US-OR-02](#us-or-02-edit-event) | [Organizer Tools](#organizer-tools) | Edit Event | - | [Event Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-edition) 
 [US-OR-03](#us-or-03-cancel-event) | [Organizer Tools](#organizer-tools) | Cancel Event | - | [Event Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-edition) 
-[US-OR-04](#us-or-04-manage-attendance) | [Organizer Tools](#organizer-tools) | Manage Attendance | - | [text](url) 
-[US-FL-01](#us-fl-01-follow-organizer) | [Social & Following](#social--following) | Follow Organizer | - | [text](url) 
-[US-FL-02](#us-fl-02-follow-other-student) | [Social & Following](#social--following) | Follow Other Student | - | [text](url) 
-[US-FL-03](#us-fl-03-followed-events-feed) | [Social & Following](#social--following) | Followed Events Feed | - | [text](url) 
-[US-ML-01](#us-ml-01-multilingual-interface) | [Multilingual](#multilingual-support) | Multilingual Interface | - | [text](url) 
-[US-FE-01](#us-fe-01-personalized-recommendations) | [Future Enhancements](#future-enhancements) | Personalized Recommendations | - | [text](url) 
-[US-FE-02](#us-fe-02-ai-event-assistant) | [Future Enhancements](#future-enhancements) | AI Event Assistant | - | [text](url) 
-[US-FE-03](#us-fe-03-automated-translation) | [Future Enhancements](#future-enhancements) | Automated Translation | - | [text](url) 
+[US-OR-04](#us-or-04-manage-attendance) | [Organizer Tools](#organizer-tools) | Manage Attendance | - | [Event Detail](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-detail) 
+[US-FL-01](#us-fl-01-follow-organizer) | [Social & Following](#social--following) | Follow Organizer | - | [Profile Visualization & Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile-visualization--edition) 
+[US-FL-02](#us-fl-02-follow-other-student) | [Social & Following](#social--following) | Follow Other Student | - | [Profile Visualization & Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile-visualization--edition) 
+[US-FL-03](#us-fl-03-followed-events-feed) | [Social & Following](#social--following) | Followed Events Feed | - | [User Feed](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#user-feed) 
+[US-ML-01](#us-ml-01-multilingual-interface) | [Multilingual](#multilingual-support) | Multilingual Interface | - | All pages 
+[US-FE-01](#us-fe-01-personalized-recommendations) | [Future Enhancements](#future-enhancements) | Personalized Recommendations | - | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
+[US-FE-02](#us-fe-02-ai-event-assistant) | [Future Enhancements](#future-enhancements) | AI Event Assistant | - | All pages 
+[US-FE-03](#us-fe-03-automated-translation) | [Future Enhancements](#future-enhancements) | Automated Translation | - | All pages 
 
 ## User Management
 
