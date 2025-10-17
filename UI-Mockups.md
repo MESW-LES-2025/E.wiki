@@ -14,9 +14,6 @@ Mockups of the UI webpages.
 
 ### **Event Catalogue**
 
-### **Trending Events**
-obs: I believe this could be just a sort variable in the catalogue page
-
 ### **Event Detail**
 
 ### **Event Creation**
