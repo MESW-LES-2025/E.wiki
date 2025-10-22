@@ -5,7 +5,8 @@ Mockups of the UI webpages.
 ### **Sign Up**
 
 ### **Login**
-<img width="1205" height="678" alt="image" src="https://github.com/user-attachments/assets/a54f000f-a71c-4d86-a683-adee6b30f564" />
+<img width="1365" height="733" alt="image" src="https://github.com/user-attachments/assets/b0509eb0-6f1f-43e5-b0a4-4a5a86b33c15" />
+
 
 ### **Profile Visualization & Edition**
 
