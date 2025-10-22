@@ -18,6 +18,9 @@ Mockups of the UI webpages.
 
 ### **Password Reset**
 
+<img src="https://github.com/user-attachments/assets/55cc0c5a-859e-49d6-8e19-68782a623d2e" style="max-width:100%; height:auto;" />
+
+
 ### **User Feed**
 
 ### **Event Catalogue**
