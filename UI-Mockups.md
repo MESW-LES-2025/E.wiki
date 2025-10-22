@@ -4,10 +4,17 @@ Mockups of the UI webpages.
 
 ### **Sign Up**
 
+<img src="https://github.com/user-attachments/assets/436a0c70-f194-4666-9d6b-f1252bcff776" style="max-width:100%; height:auto;" />
+
+
 ### **Login**
-<img src="https://github.com/user-attachments/assets/f0ea483d-68e6-4993-9a6a-3f7815b1ae02" style="max-width:100%; height:auto;" />
+
+<img src="https://github.com/user-attachments/assets/94131853-a176-487d-a1ea-5ba500a856e8" style="max-width:100%; height:auto;" />
 
 ### **Profile Visualization & Edition**
+
+<img src="https://github.com/user-attachments/assets/72646ef8-cb37-4137-8c17-0bcaf53f5b25" style="max-width:100%; height:auto;" />
+
 
 ### **Password Reset**
 
