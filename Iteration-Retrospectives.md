@@ -11,6 +11,10 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 
 ## 06-11-2025 [- Iteration 1](https://github.com/orgs/MESW-LES-2025/projects/5/views/1)
 
+<img width="1304" height="565" alt="Screenshot 2025-10-24 at 17 02 42" src="https://github.com/user-attachments/assets/8aae14de-b617-4c1b-9555-f2494c79967e" />
+
+
+
 | Contributor | What went well | What could be improved | Action items for next Sprint |
 |-------------|----------------|------------------------|------------------------------|
 |   Afonso    |                |                        |                              |
