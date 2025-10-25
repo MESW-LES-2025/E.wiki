@@ -1,7 +1,4 @@
-- As an Erasmus student, I want to be able to filter my feed based on the date, the type and the faculty of the event and whether it’s paid or free.
-- As an Erasmus student, I want to create chat groups in which I can talk to other registered students.
-
-## Summary Table
+## User Story Table
 
 ID | Category | Short Title | Issue Link | Mockup
 -- | -- | -- | -- | --
