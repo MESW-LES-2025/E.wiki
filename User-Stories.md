@@ -24,6 +24,9 @@ ID | Category | Short Title | Issue Link | Mockup
 [US-CA-01](https://github.com/MESW-LES-2025/E/issues/35) | [Calendar](https://github.com/MESW-LES-2025/E/issues/7) | Calendar Visualization | - | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
 [US-CA-02](https://github.com/MESW-LES-2025/E/issues/36) | [Calendar](https://github.com/MESW-LES-2025/E/issues/7) | Google Calendar Integration | - | [Profile Visualization & Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile-visualization--edition) 
 [US-MA-01](https://github.com/MESW-LES-2025/E/issues/37) | [Map](https://github.com/MESW-LES-2025/E/issues/8) | Map Visualization | - | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
-
+[US-NT-01](https://github.com/MESW-LES-2025/E/issues/39) | [Notifications](https://github.com/MESW-LES-2025/E/issues/38) | New Event Alerts | - | [Notifications Page](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#notifications-page) 
+[US-NT-02](https://github.com/MESW-LES-2025/E/issues/40) | [Notifications](https://github.com/MESW-LES-2025/E/issues/38) | Event Reminder Alerts | - | [Notifications Page](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#notifications-page) 
+[US-NT-03](https://github.com/MESW-LES-2025/E/issues/41) | [Notifications](https://github.com/MESW-LES-2025/E/issues/38) | Event Change Alerts | - | [Notifications Page](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#notifications-page) 
+[US-NT-04](https://github.com/MESW-LES-2025/E/issues/42) | [Notifications](https://github.com/MESW-LES-2025/E/issues/38) | Notification Preferences | - | [Notification Settings](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#notification-settings) 
 
 
