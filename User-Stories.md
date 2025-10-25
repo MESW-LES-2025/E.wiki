@@ -28,5 +28,7 @@ ID | Category | Short Title | Issue Link | Mockup
 [US-NT-02](https://github.com/MESW-LES-2025/E/issues/40) | [Notifications](https://github.com/MESW-LES-2025/E/issues/38) | Event Reminder Alerts | - | [Notifications Page](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#notifications-page) 
 [US-NT-03](https://github.com/MESW-LES-2025/E/issues/41) | [Notifications](https://github.com/MESW-LES-2025/E/issues/38) | Event Change Alerts | - | [Notifications Page](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#notifications-page) 
 [US-NT-04](https://github.com/MESW-LES-2025/E/issues/42) | [Notifications](https://github.com/MESW-LES-2025/E/issues/38) | Notification Preferences | - | [Notification Settings](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#notification-settings) 
+[US-FE-01](https://github.com/MESW-LES-2025/E/issues/44) | [Future Enhancements](https://github.com/MESW-LES-2025/E/issues/43) | Multilingual Interface | - | All pages
+[US-FE-02](https://github.com/MESW-LES-2025/E/issues/45) | [Future Enhancements](https://github.com/MESW-LES-2025/E/issues/43) | Password Reset | - | [Password Reset](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#password-reset)
 
 
