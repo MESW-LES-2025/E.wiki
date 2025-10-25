@@ -21,4 +21,7 @@ ID | Category | Short Title | Issue Link | Mockup
 [US-SF-03](https://github.com/MESW-LES-2025/E/issues/32) | [Search & Filters](https://github.com/MESW-LES-2025/E/issues/29) | Keyword Search | - | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
 [US-FP-01](https://github.com/MESW-LES-2025/E/issues/33) | [Follow Profiles](https://github.com/MESW-LES-2025/E/issues/6) | Follow Organizer | - | [Profile Visualization & Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile-visualization--edition) 
 [US-FP-02](https://github.com/MESW-LES-2025/E/issues/34) | [Follow Profiles](https://github.com/MESW-LES-2025/E/issues/6) | Follow Other Student | - | [Profile Visualization & Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile-visualization--edition) 
+[US-CA-01](https://github.com/MESW-LES-2025/E/issues/35) | [Calendar](https://github.com/MESW-LES-2025/E/issues/7) | Calendar Visualization | - | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
+[US-CA-02](https://github.com/MESW-LES-2025/E/issues/36) | [Calendar](https://github.com/MESW-LES-2025/E/issues/7) | Google Calendar Integration | - | [Profile Visualization & Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile-visualization--edition) 
+
 
