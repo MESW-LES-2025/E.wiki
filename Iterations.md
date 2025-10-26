@@ -11,9 +11,13 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 
 ## 06-11-2025 [- Iteration 1](https://github.com/orgs/MESW-LES-2025/projects/5/views/1)
 
-<img width="1304" height="565" alt="Screenshot 2025-10-24 at 17 02 42" src="https://github.com/user-attachments/assets/8aae14de-b617-4c1b-9555-f2494c79967e" />
+### Sprint Start
 
+<img width="1618" alt="Screenshot 2025-10-26 at 16 42 04" src="https://github.com/user-attachments/assets/e3f3d023-c9fd-45d1-9d01-200ddfffa063" />
 
+### Sprint End
+
+### Sprint Retrospective
 
 | Contributor | What went well | What could be improved | Action items for next Sprint |
 |-------------|----------------|------------------------|------------------------------|
@@ -25,6 +29,12 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 
 ## 20-11-2025 [- Iteration 2](https://github.com/orgs/MESW-LES-2025/projects/5/views/8)
 
+### Sprint Start
+
+### Sprint End
+
+### Sprint Retrospective
+
 | Contributor | What went well | What could be improved | Action items for next Sprint |
 |-------------|----------------|------------------------|------------------------------|
 |   Afonso    |                |                        |                              |
@@ -34,6 +44,12 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 |    Petra    |                |                        |                              |
 
 ## 04-12-2025 [- Iteration 3](https://github.com/orgs/MESW-LES-2025/projects/5/views/9)
+
+### Sprint Start
+
+### Sprint End
+
+### Sprint Retrospective
 
 | Contributor | What went well | What could be improved | Action items for next Sprint |
 |-------------|----------------|------------------------|------------------------------|
@@ -45,6 +61,12 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 
 
 ## 18-12-2025 [- Iteration 4](https://github.com/orgs/MESW-LES-2025/projects/5/views/10)
+
+### Sprint Start
+
+### Sprint End
+
+### Sprint Retrospective
 
 | Contributor | What went well | What could be improved | Action items for next Sprint |
 |-------------|----------------|------------------------|------------------------------|
