@@ -1,6 +1,6 @@
 ## User Story Table
 
-ID | Category | Short Title | Mockup
+ID | Epic | Short Title | Mockup
 -- | -- | -- | --
 [US-PA-01](http://github.com/MESW-LES-2025/E/issues/14) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | Sign-up | [Sign Up](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#sign-up) 
 [US-PA-02](https://github.com/MESW-LES-2025/E/issues/13) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | Login | [Login](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#login) 
