@@ -21,13 +21,7 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 
 ### Sprint Retrospective
 
-| Contributor | What went well | What could be improved | Action items for next Sprint |
-|-------------|----------------|------------------------|------------------------------|
-|   Afonso    |                |                        |                              |
-|   Eduardo   |                |                        |                              |
-|   Gustavo   |                |                        |                              |
-|    Pedro    |                |                        |                              |
-|    Petra    |                |                        |                              |
+<img width="1293" height="374" alt="image" src="https://github.com/user-attachments/assets/e349531d-c2ff-444f-b452-d044bcac72b5" />
 
 ### Planned x Effective
 
