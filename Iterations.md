@@ -35,6 +35,9 @@ Planned Effort: 17 story points
 
 Effective Effort: 19 story points
 
+Issues that carried over to next iteration:
+* [Issue 14](https://github.com/MESW-LES-2025/E/issues/14): 4 story points
+
 Extra issues done:
 * [Issue 10](https://github.com/MESW-LES-2025/E/issues/10): 3 story points
 * [Issue 11](https://github.com/MESW-LES-2025/E/issues/11): 3 story points
