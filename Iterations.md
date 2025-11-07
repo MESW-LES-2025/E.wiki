@@ -29,6 +29,16 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 |    Pedro    |                |                        |                              |
 |    Petra    |                |                        |                              |
 
+### Planned x Effective
+
+Planned Effort: 17 story points
+
+Effective Effort: 19 story points
+
+Extra issues done:
+* [Issue 10](https://github.com/MESW-LES-2025/E/issues/10): 3 story points
+* [Issue 11](https://github.com/MESW-LES-2025/E/issues/11): 3 story points
+
 ## 20-11-2025 [- Iteration 2](https://github.com/orgs/MESW-LES-2025/projects/5/views/8)
 
 ### Sprint Start
