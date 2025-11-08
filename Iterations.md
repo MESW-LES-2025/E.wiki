@@ -23,6 +23,10 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 
 <img width="1618" alt="Iteration 1 - Sprint End" src="https://github.com/user-attachments/assets/94bf5f9f-b9e8-4133-b0c6-6e3a38f528cf" />
 
+### Increment Demonstration
+
+https://github.com/user-attachments/assets/0299415e-9baa-4584-9428-64358d79f784
+
 ### Sprint Retrospective
 
 <img width="1293" height="374" alt="image" src="https://github.com/user-attachments/assets/e349531d-c2ff-444f-b452-d044bcac72b5" />
@@ -40,8 +44,6 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 * [Issue 10 - Continuous Deployment](https://github.com/MESW-LES-2025/E/issues/10): 3 story points
 * [Issue 11 - Continuous Integration](https://github.com/MESW-LES-2025/E/issues/11): 3 story points
 
-
-
 ## 20-11-2025 [- Iteration 2](https://github.com/orgs/MESW-LES-2025/projects/5/views/8)
 **Repository Tag:**
 
@@ -50,6 +52,8 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 <img width="1204" height="599" alt="image" src="https://github.com/user-attachments/assets/71094dc9-eddc-4af3-b987-70f33cbee986" />
 
 ### Sprint End
+
+### Increment Demonstration
 
 ### Sprint Retrospective
 
@@ -72,6 +76,8 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 ### Sprint Start
 
 ### Sprint End
+
+### Increment Demonstration
 
 ### Sprint Retrospective
 
@@ -97,6 +103,10 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 ### Sprint Start
 
 ### Sprint End
+
+### Increment Demonstration
+
+### Sprint Retrospective
 
 ### Planned vs Effective
 
