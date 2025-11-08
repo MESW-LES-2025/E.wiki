@@ -9,7 +9,11 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 >
 > For more information, see [www.scrum.org](https://www.scrum.org/resources/what-is-a-sprint-retrospective).
 
+
+
+
 ## 06-11-2025 [- Iteration 1](https://github.com/orgs/MESW-LES-2025/projects/5/views/1)
+**Repository Tag: [Iteration 1](https://github.com/MESW-LES-2025/E/releases/tag/Iteration-1)**
 
 ### Sprint Start
 
@@ -23,20 +27,23 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 
 <img width="1293" height="374" alt="image" src="https://github.com/user-attachments/assets/e349531d-c2ff-444f-b452-d044bcac72b5" />
 
-### Planned x Effective
+### Planned vs Effective
 
-Planned Effort: 17 story points
+**Planned Effort: 17 story points**
 
-Effective Effort: 19 story points
+**Effective Effort: 19 story points**
 
-Issues that carried over to next iteration:
-* [Issue 14](https://github.com/MESW-LES-2025/E/issues/14): 4 story points
+**Issues that carried over to next iteration:**
+* [Issue 14 - Sign-up](https://github.com/MESW-LES-2025/E/issues/14): 4 story points
 
-Extra issues done:
-* [Issue 10](https://github.com/MESW-LES-2025/E/issues/10): 3 story points
-* [Issue 11](https://github.com/MESW-LES-2025/E/issues/11): 3 story points
+**Extra issues done:**
+* [Issue 10 - Continuous Deployment](https://github.com/MESW-LES-2025/E/issues/10): 3 story points
+* [Issue 11 - Continuous Integration](https://github.com/MESW-LES-2025/E/issues/11): 3 story points
+
+
 
 ## 20-11-2025 [- Iteration 2](https://github.com/orgs/MESW-LES-2025/projects/5/views/8)
+**Repository Tag:**
 
 ### Sprint Start
 
@@ -44,15 +51,21 @@ Extra issues done:
 
 ### Sprint Retrospective
 
-| Contributor | What went well | What could be improved | Action items for next Sprint |
-|-------------|----------------|------------------------|------------------------------|
-|   Afonso    |                |                        |                              |
-|   Eduardo   |                |                        |                              |
-|   Gustavo   |                |                        |                              |
-|    Pedro    |                |                        |                              |
-|    Petra    |                |                        |                              |
+### Planned vs Effective
+
+**Planned Effort: XXXXX story points**
+
+**Effective Effort: XXXXX story points**
+
+
+**Issues that carried over to next iteration:**
+
+
+**Extra issues done:**
+
 
 ## 04-12-2025 [- Iteration 3](https://github.com/orgs/MESW-LES-2025/projects/5/views/9)
+**Repository Tag:**
 
 ### Sprint Start
 
@@ -60,27 +73,37 @@ Extra issues done:
 
 ### Sprint Retrospective
 
-| Contributor | What went well | What could be improved | Action items for next Sprint |
-|-------------|----------------|------------------------|------------------------------|
-|   Afonso    |                |                        |                              |
-|   Eduardo   |                |                        |                              |
-|   Gustavo   |                |                        |                              |
-|    Pedro    |                |                        |                              |
-|    Petra    |                |                        |                              |
+### Planned vs Effective
+
+**Planned Effort: XXXXX story points**
+
+**Effective Effort: XXXXX story points**
+
+
+**Issues that carried over to next iteration:**
+
+
+**Extra issues done:**
+
+
 
 
 ## 18-12-2025 [- Iteration 4](https://github.com/orgs/MESW-LES-2025/projects/5/views/10)
+**Repository Tag:**
+
 
 ### Sprint Start
 
 ### Sprint End
 
-### Sprint Retrospective
+### Planned vs Effective
 
-| Contributor | What went well | What could be improved | Action items for next Sprint |
-|-------------|----------------|------------------------|------------------------------|
-|   Afonso    |                |                        |                              |
-|   Eduardo   |                |                        |                              |
-|   Gustavo   |                |                        |                              |
-|    Pedro    |                |                        |                              |
-|    Petra    |                |                        |                              |
+**Planned Effort: XXXXX story points**
+
+**Effective Effort: XXXXX story points**
+
+
+**Issues that carried over to next iteration:**
+
+
+**Extra issues done:**
