@@ -47,6 +47,8 @@ This Wiki page contains a report of our team's iteration-based retrospective ses
 
 ### Sprint Start
 
+<img width="1204" height="599" alt="image" src="https://github.com/user-attachments/assets/71094dc9-eddc-4af3-b987-70f33cbee986" />
+
 ### Sprint End
 
 ### Sprint Retrospective
