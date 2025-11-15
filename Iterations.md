@@ -44,6 +44,22 @@ https://github.com/user-attachments/assets/0299415e-9baa-4584-9428-64358d79f784
 * [Issue 10 - Continuous Deployment](https://github.com/MESW-LES-2025/E/issues/10): 3 story points
 * [Issue 11 - Continuous Integration](https://github.com/MESW-LES-2025/E/issues/11): 3 story points
 
+### Feedbacks & Improvements
+1. Improve Product Vision (Wiki)
+* Adds stakeholders and competitors
+* Create product logo
+2. Improve User stories
+* Format description and acceptance criteria
+* Link to mockups
+* Create sub-tasks
+3. Make Acceptance Tests
+* As a baseline, acceptance tests executed manually
+* Ideally, have automated acceptance tests
+4. Unit tests
+* Adds more unit tests
+5. Improve CI/CD README documentation
+* Link to pipeline runs
+
 ## 20-11-2025 [- Iteration 2](https://github.com/orgs/MESW-LES-2025/projects/5/views/8)
 **Repository Tag:**
 
