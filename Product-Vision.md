@@ -6,13 +6,13 @@ To create a single, trusted platform that helps Erasmus students in Porto discov
 
 ### **Stakeholders**
 
-Our primary stakeholders are <ins>international (Erasmus) students living in or arriving in Porto<ins>.
+Our primary stakeholders are <u>international (Erasmus) students living in or arriving in Porto</u>.
 The Erasmus students often face challenges related to:
 
 - Finding up-to-date and reliable information about local events and opportunities
 - Integrating into the local and international student community
 
-Secondary stakeholders include <ins>event organizers (student associations, universities, cultural organizations)<ins> who wish to reach Erasmus students more effectively.
+Secondary stakeholders include <u>event organizers (student associations, universities, cultural organizations)</u> who wish to reach Erasmus students more effectively.
 
 ---
 
