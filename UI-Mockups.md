@@ -28,7 +28,7 @@ Mockups of the UI webpages.
 
 ### **Event Detail**
 
-<img width="1919" height="989" alt="image" src="https://github.com/user-attachments/assets/01251e5a-9fd5-4d46-a2a6-0b9c355a6818" />
+<img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/01251e5a-9fd5-4d46-a2a6-0b9c355a6818" />
 
 
 ### **Event Creation**
