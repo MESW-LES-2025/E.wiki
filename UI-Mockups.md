@@ -7,8 +7,6 @@ Mockups of the UI webpages.
 <img src="https://github.com/user-attachments/assets/2de0dd83-1a98-4aae-b5af-f0bf2b282317" style="max-width:100%; height:auto;"  />
 
 
-
-
 ### **Login**
 
 <img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/ce8d134b-db48-4c13-affc-dab5002b91ae" />
@@ -28,11 +26,9 @@ Mockups of the UI webpages.
 <img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/77c8c00d-2f96-4b85-ba39-f73ac0e09b8f" />
 
 
-### **Event Catalogue**
-
 ### **Event Detail**
 
-<img width="1328" height="986" alt="image" src="https://github.com/user-attachments/assets/22645358-c491-426c-9f65-db3d62f48538" />
+<img width="1919" height="989" alt="image" src="https://github.com/user-attachments/assets/01251e5a-9fd5-4d46-a2a6-0b9c355a6818" />
 
 
 ### **Event Creation**
