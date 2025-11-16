@@ -14,6 +14,12 @@ The Erasmus students often face challenges related to:
 
 Secondary stakeholders include <u>event organizers (student associations, universities, cultural organizations)</u> who wish to reach Erasmus students more effectively.
 
+### **Competitors**
+
+Our main competitors, broadly speaking, are other platforms or tools that allow for users to search, participate, plan and organize events or get-togethers, such as facebook or whatsapp.
+
+Our main advantage to our competitors is that whereas they have features that can be used to support the participation and organization of events (e.g. chat groups, posts and timeline), they are not optimised for those specific goals, while Eramus in Porto is specialized to those objectives.
+
 ---
 
 ### **Needs**
