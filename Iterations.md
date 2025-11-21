@@ -61,7 +61,7 @@ https://github.com/user-attachments/assets/0299415e-9baa-4584-9428-64358d79f784
 * Link to pipeline runs
 
 ## 20-11-2025 [- Iteration 2](https://github.com/orgs/MESW-LES-2025/projects/5/views/8)
-**Repository Tag:**
+**Repository Tag: [Iteration 2](https://github.com/MESW-LES-2025/E/releases/tag/Iteration-2)**
 
 ### Sprint Start
 
@@ -69,19 +69,22 @@ https://github.com/user-attachments/assets/0299415e-9baa-4584-9428-64358d79f784
 
 ### Sprint End
 
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/e25a7e92-73c1-4c95-b324-765c605cad12" />
+
 ### Increment Demonstration
 
 ### Sprint Retrospective
 
 ### Planned vs Effective
 
-**Planned Effort: XXXXX story points**
+**Planned Effort: 19 story points**
 
-**Effective Effort: XXXXX story points**
-
+**Effective Effort: 12 story points**
 
 **Issues that carried over to next iteration:**
 
+* [Issue 21 - View my Profile](https://github.com/MESW-LES-2025/E/issues/21): 3 story points
+* [Issue 35 - Calendar Visualization](https://github.com/MESW-LES-2025/E/issues/35): 4 story points
 
 **Extra issues done:**
 
@@ -99,10 +102,9 @@ https://github.com/user-attachments/assets/0299415e-9baa-4584-9428-64358d79f784
 
 ### Planned vs Effective
 
-**Planned Effort: XXXXX story points**
+**Planned Effort: XXXX story points**
 
-**Effective Effort: XXXXX story points**
-
+**Effective Effort: XXXX story points**
 
 **Issues that carried over to next iteration:**
 
