@@ -73,6 +73,8 @@ https://github.com/user-attachments/assets/0299415e-9baa-4584-9428-64358d79f784
 
 ### Increment Demonstration
 
+https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
+
 ### Sprint Retrospective
 
 <img width="1618" alt="image" src="https://github.com/user-attachments/assets/ff2061e9-edbb-45c2-b1cf-087cf6b3a726" />
@@ -95,6 +97,8 @@ https://github.com/user-attachments/assets/0299415e-9baa-4584-9428-64358d79f784
 **Repository Tag:**
 
 ### Sprint Start
+
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/65b645cc-b2de-4877-abd2-1e25f90cb94b" />
 
 ### Sprint End
 
