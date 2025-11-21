@@ -38,6 +38,10 @@ Mockups of the UI webpages.
 
 ### **Event Edition**
 
+### **Calendar Page**
+
+![WhatsApp Image 2025-11-21 at 04 49 00](https://github.com/user-attachments/assets/d09bfe84-5ef4-42a4-a910-a51daa324376)
+
 ### **Notifications Page**
 
 ### **Notification Settings**
