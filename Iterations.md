@@ -75,6 +75,8 @@ https://github.com/user-attachments/assets/0299415e-9baa-4584-9428-64358d79f784
 
 ### Sprint Retrospective
 
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/ff2061e9-edbb-45c2-b1cf-087cf6b3a726" />
+
 ### Planned vs Effective
 
 **Planned Effort: 19 story points**
