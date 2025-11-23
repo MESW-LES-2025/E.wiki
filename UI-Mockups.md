@@ -2,6 +2,8 @@ Mockups of the UI webpages.
 
 ### **Landing Page**
 
+![WhatsApp Image 2025-11-23 at 22 47 42](https://github.com/user-attachments/assets/59064ce1-469d-4499-9b2b-863452097780)
+
 ### **Sign Up**
 
 <img src="https://github.com/user-attachments/assets/2de0dd83-1a98-4aae-b5af-f0bf2b282317" style="max-width:100%; height:auto;"  />
