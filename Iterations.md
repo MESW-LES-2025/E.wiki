@@ -104,6 +104,8 @@ https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
 
 ### Increment Demonstration
 
+### Increment Summary
+
 ### Sprint Retrospective
 
 ### Planned vs Effective
