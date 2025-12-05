@@ -114,14 +114,14 @@ In this Iteration, the following features were delivered:
 * [Issue 21 - View my Profile](https://github.com/MESW-LES-2025/E/issues/21): Enables the user to access a "My Profile" page and see his/her profile information.
 * [Issue 26 - Edit Event](https://github.com/MESW-LES-2025/E/issues/26): Enables organizers to edit events they created.
 * [Issue 29 - Event Timeline filters - Homepage](https://github.com/MESW-LES-2025/E/issues/29): Enables users to filter the events that appear on the timeline based on several parameters (e.g. date and category).
-* [Issue 33 - Follow Organization](https://github.com/MESW-LES-2025/E/issues/33): 
+* [Issue 33 - Follow Organization](https://github.com/MESW-LES-2025/E/issues/33): Enables users to follow organizations, which in the future will enable the user to be notified of the organization's activities.
 * [Issue 35 - Calendar Visualization](https://github.com/MESW-LES-2025/E/issues/35): Enables users to see the events in a calendar view.
-* [Issue 82 - Show Interest in Event](https://github.com/MESW-LES-2025/E/issues/82): 
+* [Issue 82 - Show Interest in Event](https://github.com/MESW-LES-2025/E/issues/82): Enables users to "show interest" in the event, which in the future will enable the user to be notified of the event's changes.
 * [Issue 88 - See Participants of an Event](https://github.com/MESW-LES-2025/E/issues/88): Enables organizers of an event to see which users are participanting in the event.
 * [Issue 89 - Notifications Page](https://github.com/MESW-LES-2025/E/issues/89): Enables users to access a "Notifications" page, where they can see notifications of interest.
-* [Issue 94 - Manage collaborators in organizations](https://github.com/MESW-LES-2025/E/issues/94): 
-* [Issue 95 - Event permissions and lifecycle within organizations](https://github.com/MESW-LES-2025/E/issues/95): 
-* [Issue 96 - My Events hub and navigation](https://github.com/MESW-LES-2025/E/issues/96): 
+* [Issue 94 - Manage collaborators in organizations](https://github.com/MESW-LES-2025/E/issues/94): Enables organizers who are owners of organizations to add other organizers as collaborators of that organization.
+* [Issue 95 - Event permissions and lifecycle within organizations](https://github.com/MESW-LES-2025/E/issues/95): Enables organizers who are collaborators of organizations to create events for that organization, among of permissioning within the organization (e.g. the owner can change events of collaborators but the other way around is not permited).
+* [Issue 96 - My Events hub and navigation](https://github.com/MESW-LES-2025/E/issues/96): Enables users to access a "My Events" page, where they can see events they are participating and organizing.
 
 ### Sprint Retrospective
 
