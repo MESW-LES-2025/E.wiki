@@ -108,6 +108,21 @@ https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
 
 ### Increment Summary
 
+In this Iteration, the following features were delivered:
+
+[Issue 16 - Edit Profile](https://github.com/MESW-LES-2025/E/issues/16):
+[Issue 21 - View my Profile](https://github.com/MESW-LES-2025/E/issues/21):
+[Issue 26 - Edit Event](https://github.com/MESW-LES-2025/E/issues/26):
+[Issue 29 - Event Timeline filters - Homepage](https://github.com/MESW-LES-2025/E/issues/29):
+[Issue 33 - Follow Organization](https://github.com/MESW-LES-2025/E/issues/33):
+[Issue 35 - Calendar Visualization](https://github.com/MESW-LES-2025/E/issues/35):
+[Issue 82 - Show Interest in Event](https://github.com/MESW-LES-2025/E/issues/82):
+[Issue 88 - See Participants of an Event](https://github.com/MESW-LES-2025/E/issues/88):
+[Issue 89 - Notifications Page](https://github.com/MESW-LES-2025/E/issues/89):
+[Issue 94 - Manage collaborators in organizations](https://github.com/MESW-LES-2025/E/issues/94):
+[Issue 95 - Event permissions and lifecycle within organizations](https://github.com/MESW-LES-2025/E/issues/95):
+[Issue 96 - My Events hub and navigation](https://github.com/MESW-LES-2025/E/issues/96):
+
 ### Sprint Retrospective
 
 <img width="1618" alt="image" src="https://github.com/user-attachments/assets/dfc942a8-709d-4702-9e39-67f554ef4858" />
