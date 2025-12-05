@@ -102,6 +102,8 @@ https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
 
 ### Sprint End
 
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/1ddd25c3-ff5b-48f2-8ceb-3f1864cad386" />
+
 ### Increment Demonstration
 
 ### Increment Summary
