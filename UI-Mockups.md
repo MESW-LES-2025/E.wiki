@@ -32,6 +32,9 @@ Mockups of the UI webpages.
 
 <img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/01251e5a-9fd5-4d46-a2a6-0b9c355a6818" />
 
+### **Participants List on Event Detail**
+
+<img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/051311b2-717a-4620-8435-d43d4df3249b" />
 
 ### **Event Creation**
 
