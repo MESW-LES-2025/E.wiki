@@ -124,8 +124,8 @@ https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
 
 **Extra issues done:**
 
-* [Issue 82 - Show Interest in Event](https://github.com/MESW-LES-2025/E/issues/82): 4 story points
 * [Issue 33 - Follow Organization](https://github.com/MESW-LES-2025/E/issues/33): 3 story points
+* [Issue 82 - Show Interest in Event](https://github.com/MESW-LES-2025/E/issues/82): 4 story points
 * [Issue 94 - Manage collaborators in organizations](https://github.com/MESW-LES-2025/E/issues/94): 5 story points
 * [Issue 95 - Event permissions and lifecycle within organizations](https://github.com/MESW-LES-2025/E/issues/95): 6 story points
 * [Issue 96 - My Events hub and navigation](https://github.com/MESW-LES-2025/E/issues/96): 5 story points
