@@ -102,7 +102,7 @@ https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
 
 ### Sprint End
 
-<img width="1618" alt="image" src="https://github.com/user-attachments/assets/1ddd25c3-ff5b-48f2-8ceb-3f1864cad386" />
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/bc15763b-0b22-4aeb-980a-47efd8b82616" />
 
 ### Increment Demonstration
 
@@ -110,14 +110,17 @@ https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
 
 ### Sprint Retrospective
 
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/dfc942a8-709d-4702-9e39-67f554ef4858" />
+
 ### Planned vs Effective
 
-**Planned Effort: XXXX story points**
+**Planned Effort: 22 story points**
 
-**Effective Effort: XXXX story points**
+**Effective Effort: 45 story points**
 
 **Issues that carried over to next iteration:**
 
+* [Issue 107 - Error deploying frontend](https://github.com/MESW-LES-2025/E/issues/107): 1 story points
 
 **Extra issues done:**
 
