@@ -94,7 +94,7 @@ https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
 
 
 ## 04-12-2025 [- Iteration 3](https://github.com/orgs/MESW-LES-2025/projects/5/views/9)
-**Repository Tag: [Iteration 3](https://github.com/MESW-LES-2025/E/releases/tag/Iteration-1)**
+**Repository Tag: [Iteration 3](https://github.com/MESW-LES-2025/E/releases/tag/Iteration-3)**
 
 ### Sprint Start
 
@@ -102,7 +102,7 @@ https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
 
 ### Sprint End
 
-<img width="1618" alt="image" src="https://github.com/user-attachments/assets/bc15763b-0b22-4aeb-980a-47efd8b82616" />
+<img width="1618"alt="image" src="https://github.com/user-attachments/assets/5410b9cf-d203-41dd-8155-6a273b88a2cd" />
 
 ### Increment Demonstration
 
@@ -133,11 +133,11 @@ In this Iteration, the following features were delivered:
 
 **Planned Effort: 22 story points**
 
-**Effective Effort: 45 story points**
+**Effective Effort: 46 story points**
 
 **Issues that carried over to next iteration:**
 
-* [Issue 107 - Error deploying frontend](https://github.com/MESW-LES-2025/E/issues/107): 1 story points
+No issues carried over to next iteration.
 
 **Extra issues done:**
 
