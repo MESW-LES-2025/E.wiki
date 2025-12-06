@@ -102,7 +102,7 @@ https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
 
 ### Sprint End
 
-<img width="1618"alt="image" src="https://github.com/user-attachments/assets/5410b9cf-d203-41dd-8155-6a273b88a2cd" />
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/5410b9cf-d203-41dd-8155-6a273b88a2cd" />
 
 ### Increment Demonstration
 
@@ -146,6 +146,7 @@ No issues carried over to next iteration.
 * [Issue 94 - Manage collaborators in organizations](https://github.com/MESW-LES-2025/E/issues/94): 5 story points
 * [Issue 95 - Event permissions and lifecycle within organizations](https://github.com/MESW-LES-2025/E/issues/95): 6 story points
 * [Issue 96 - My Events hub and navigation](https://github.com/MESW-LES-2025/E/issues/96): 5 story points
+* [Issue 107 - Error deploying frontend](https://github.com/MESW-LES-2025/E/issues/107): 1 story points
 
 ## 18-12-2025 [- Iteration 4](https://github.com/orgs/MESW-LES-2025/projects/5/views/10)
 **Repository Tag:**
