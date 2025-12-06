@@ -150,8 +150,9 @@ In this Iteration, the following features were delivered:
 ## 18-12-2025 [- Iteration 4](https://github.com/orgs/MESW-LES-2025/projects/5/views/10)
 **Repository Tag:**
 
-
 ### Sprint Start
+
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/94b44596-b634-4b35-8c5f-ea7252c18e51" />
 
 ### Sprint End
 
