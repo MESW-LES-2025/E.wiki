@@ -53,5 +53,8 @@ Mockups of the UI webpages.
 
 ### **Notifications Page**
 
+<img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/30c6f9d8-6652-4799-8b0f-4f6230abe73b" />
+
+
 ### **Notification Settings**
 
