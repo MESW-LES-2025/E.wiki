@@ -29,10 +29,6 @@ Mockups of the UI webpages.
 
 <img style="max-width:100%; height:auto;"  src="https://github.com/user-attachments/assets/6a510d80-95ec-4e7e-9d07-70a49d34e435" />
 
-### **User Feed**
-
-<img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/77c8c00d-2f96-4b85-ba39-f73ac0e09b8f" />
-
 
 ### **Event Detail**
 
