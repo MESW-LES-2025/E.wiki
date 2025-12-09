@@ -1,6 +1,6 @@
 Mockups of the UI webpages.
 
-### **Landing Page**
+### **Home Page**
 
 ![WhatsApp Image 2025-11-23 at 22 47 42](https://github.com/user-attachments/assets/59064ce1-469d-4499-9b2b-863452097780)
 
