@@ -4,9 +4,9 @@ ID | Epic | Short Title | Mockup
 -- | -- | -- | --
 [US-PA-01](http://github.com/MESW-LES-2025/E/issues/14) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | Sign-up | [Sign Up](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#sign-up) 
 [US-PA-02](https://github.com/MESW-LES-2025/E/issues/13) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | Login | [Login](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#login) 
-[US-PA-03](https://github.com/MESW-LES-2025/E/issues/15) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | Logout | [Profile Visualization & Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile-visualization--edition) 
-[US-PA-04](https://github.com/MESW-LES-2025/E/issues/21) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | View my Profile | [Profile Visualization & Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile-visualization--edition) 
-[US-PA-05](https://github.com/MESW-LES-2025/E/issues/16) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | Edit Profile | [Password Reset](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#password-reset)
+[US-PA-03](https://github.com/MESW-LES-2025/E/issues/15) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | Logout | [Profile](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile) 
+[US-PA-04](https://github.com/MESW-LES-2025/E/issues/21) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | View my Profile | [Profile](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile) 
+[US-PA-05](https://github.com/MESW-LES-2025/E/issues/16) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | Edit Profile | [Profile](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile) 
 [US-PA-06](https://github.com/MESW-LES-2025/E/issues/17) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | View Profiles | [Profile Visualization & Edition](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#profile-visualization--edition) 
 [US-PA-07](https://github.com/MESW-LES-2025/E/issues/20) | [Profiles and Auth](https://github.com/MESW-LES-2025/E/issues/3) | Follow User | [Password Reset](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#password-reset)
 [US-FT-01](https://github.com/MESW-LES-2025/E/issues/23) | [Feed/Timeline](https://github.com/MESW-LES-2025/E/issues/4) | View Events Timeline | [Event Catalogue](https://github.com/MESW-LES-2025/E/wiki/UI-Mockups#event-catalogue) 
