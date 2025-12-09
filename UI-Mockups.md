@@ -44,7 +44,7 @@ Mockups of the UI webpages.
 
 
 ### **Event Edition**
-<img width="1006" height="554" alt="image" src="https://github.com/user-attachments/assets/abf2c3b7-e1f7-4ba5-aa0f-f544187de6e2" />
+<img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/0b2bfaa4-e2ac-467a-9700-61bce6c7fb0a" />
 
 
 ### **Calendar Page**
