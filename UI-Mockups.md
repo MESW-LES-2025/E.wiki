@@ -14,9 +14,10 @@ Mockups of the UI webpages.
 <img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/ce8d134b-db48-4c13-affc-dab5002b91ae" />
 
 
-### **Profile Visualization & Edition**
+### **Profile**
 
-<img style="max-width:100%; height:auto;"  src="https://github.com/user-attachments/assets/107fec07-33c3-4077-b85f-9b205b51a4e0" />
+<img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/b1b0d8ae-b025-4b8a-ab52-95d56ecee65d" />
+
 
 
 ### **Password Reset**
