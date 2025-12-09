@@ -18,7 +18,8 @@ Mockups of the UI webpages.
 
 <img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/b1b0d8ae-b025-4b8a-ab52-95d56ecee65d" />
 
-### View Organization Profiles
+
+### Organization Profile
 
 <img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/6ed8d716-3a18-4102-bde6-50fd9d5f1737" />
 
