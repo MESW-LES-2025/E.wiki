@@ -163,6 +163,8 @@ No issues carried over to next iteration.
 
 ### Planned vs Effective
 
+Obs: add reasoning to what happened to result in such planned vs effective
+
 **Planned Effort: XXXXX story points**
 
 **Effective Effort: XXXXX story points**
