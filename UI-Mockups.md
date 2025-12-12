@@ -49,7 +49,7 @@ Mockups of the UI webpages.
 
 ### **Calendar Page**
 
-![WhatsApp Image 2025-11-21 at 04 49 00](https://github.com/user-attachments/assets/d09bfe84-5ef4-42a4-a910-a51daa324376)
+<img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/f20e84ca-76c6-4836-a113-b43df5ab8666" />
 
 ### **Notifications Page**
 
