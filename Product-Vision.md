@@ -1,6 +1,7 @@
-<p align="center">
-  <img width="350" height="auto" alt="Erasmus_in_Porto_Youthful_Community_Logo-removebg-preview" src="https://github.com/user-attachments/assets/a0f909ce-684d-48ba-8aa5-b392bb60baa3" />
+<p align="left">
+<img width="700" alt="Cartaz - Erasmus in Porto cropped" src="https://github.com/user-attachments/assets/108406a4-9140-4f75-836e-072802ceb681" />
 </p>
+
 
 ### **Vision**
 
