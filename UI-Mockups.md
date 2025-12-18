@@ -2,7 +2,7 @@ Mockups of the UI webpages.
 
 ### **Home Page**
 
-![WhatsApp Image 2025-11-23 at 22 47 42](https://github.com/user-attachments/assets/59064ce1-469d-4499-9b2b-863452097780)
+![517900848-59064ce1-469d-4499-9b2b-863452097780](https://github.com/user-attachments/assets/130fa8e2-e578-46cb-b366-1a33d1af746b)
 
 ### **Sign Up**
 
@@ -53,8 +53,5 @@ Mockups of the UI webpages.
 
 ### **Notifications Page**
 
-<img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/30c6f9d8-6652-4799-8b0f-4f6230abe73b" />
-
-
-### **Notification Settings**
+<img width="866" height="485" alt="524569949-30c6f9d8-6652-4799-8b0f-4f6230abe73b" src="https://github.com/user-attachments/assets/e92f9ea4-5810-4079-9bc2-dca33de54fc0" />
 
