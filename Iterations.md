@@ -172,6 +172,8 @@ In this Iteration, the following features were delivered:
 
 ### Sprint Retrospective
 
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/fb4347f4-bf74-4740-9c30-c20f4f8d0c68" />
+
 ### Planned vs Effective
 
 Obs: add reasoning to what happened to result in such planned vs effective
