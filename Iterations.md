@@ -148,7 +148,7 @@ No issues carried over to next iteration.
 * [Issue 107 - Error deploying frontend](https://github.com/MESW-LES-2025/E/issues/107): 1 story points
 
 ## 18-12-2025 [- Iteration 4](https://github.com/orgs/MESW-LES-2025/projects/5/views/10)
-**Repository Tag:**
+**Repository Tag: [Iteration 4](https://github.com/MESW-LES-2025/E/releases/tag/Iteration-4)**
 
 ### Sprint Start
 
