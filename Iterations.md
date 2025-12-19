@@ -156,7 +156,7 @@ No issues carried over to next iteration.
 
 ### Sprint End
 
-<img width="1618" alt="image" src="https://github.com/user-attachments/assets/d2d68a58-fde5-4253-b352-f2cf9894c7f1" />
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/e1b23ddb-fbd6-457f-b448-01f3624863fc" />
 
 ### Increment Demonstration
 
@@ -169,6 +169,8 @@ In this Iteration, the following features were delivered:
 * [Issue 36 - Calendar Exportation](https://github.com/MESW-LES-2025/E/issues/36): Enables the user to export the calendar of events, so that he/she can import it in another caledar (e.g. Google Calendar).
 * [Issue 39 - New Event Alerts](https://github.com/MESW-LES-2025/E/issues/39): Notifies the user when an organization he/she follows creates a new event.
 * [Issue 40 - Event Reminder Alerts](https://github.com/MESW-LES-2025/E/issues/40): Notifies the user when an event he/she is participating is close to its scheduled date.
+* [Issue 41 - Event Change Alerts](https://github.com/MESW-LES-2025/E/issues/41): Notifies the user of changes in events he/she is participating or interested in.
+* [Issue 110 - Improvements of website design](https://github.com/MESW-LES-2025/E/issues/110): Visual overhaul of the application.
 
 ### Sprint Retrospective
 
@@ -178,18 +180,14 @@ In this Iteration, the following features were delivered:
 
 **Planned Effort: 21 story points**
 
-**Effective Effort: 13 story points**
+**Effective Effort: 21 story points**
 
 **Reasoning:** In this iteration, the main reasons for some issues not being delivered are as follows
 
-* [Issue 41 - Event Change Alerts](https://github.com/MESW-LES-2025/E/issues/41): the team member responsible for the issue could not dedicate the time to develop it, due to deliveries in other projects, and the rest of the team did not have enough available time to accommodate the issue.
-* [Issue 110 - Improvements of website design](https://github.com/MESW-LES-2025/E/issues/110): this task was blocked during the iteration, because, since it's an overhaul of the entire application, it depended on all other issues being finished.
 * [Issue 111 - Ensure all documentation is up to date](https://github.com/MESW-LES-2025/E/issues/111): this task was deprioritised to allow the development of [Issue 39 - New Event Alerts](https://github.com/MESW-LES-2025/E/issues/39).
 
 **Issues that carried over to next iteration:**
 
-* [Issue 41 - Event Change Alerts](https://github.com/MESW-LES-2025/E/issues/41): 4 story points
-* [Issue 110 - Improvements of website design](https://github.com/MESW-LES-2025/E/issues/110): 4 story points
 * [Issue 111 - Ensure all documentation is up to date](https://github.com/MESW-LES-2025/E/issues/111): 4 story points
 
 **Extra issues done:**
