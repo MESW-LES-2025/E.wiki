@@ -160,6 +160,16 @@ No issues carried over to next iteration.
 
 ### Increment Demonstration
 
+https://github.com/user-attachments/assets/646d80f6-b020-41bb-b0dc-13aebaa65ee0
+
+### Increment Summary
+
+In this Iteration, the following features were delivered:
+
+* [Issue 36 - Calendar Exportation](https://github.com/MESW-LES-2025/E/issues/36): Enables the user to export the calendar of events, so that he/she can import it in another caledar (e.g. Google Calendar).
+* [Issue 39 - New Event Alerts](https://github.com/MESW-LES-2025/E/issues/39): Notifies the user when an organization he/she follows creates a new event.
+* [Issue 40 - Event Reminder Alerts](https://github.com/MESW-LES-2025/E/issues/40): Notifies the user when an event he/she is participating is close to its scheduled date.
+
 ### Sprint Retrospective
 
 ### Planned vs Effective
