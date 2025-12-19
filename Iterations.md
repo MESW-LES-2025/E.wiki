@@ -176,11 +176,15 @@ In this Iteration, the following features were delivered:
 
 ### Planned vs Effective
 
-Obs: add reasoning to what happened to result in such planned vs effective
-
 **Planned Effort: 21 story points**
 
 **Effective Effort: 13 story points**
+
+**Reasoning:** In this iteration, the main reasons for some issues not being delivered are as follows
+
+* [Issue 41 - Event Change Alerts](https://github.com/MESW-LES-2025/E/issues/41): the team member responsible for the issue could not dedicate the time to develop it, due to deliveries in other projects, and the rest of the team did not have enough available time to accommodate the issue.
+* [Issue 110 - Improvements of website design](https://github.com/MESW-LES-2025/E/issues/110): this task was blocked during the iteration, because, since it's an overhaul of the entire application, it depended on all other issues being finished.
+* [Issue 111 - Ensure all documentation is up to date](https://github.com/MESW-LES-2025/E/issues/111): this task was deprioritised to allow the development of [Issue 39 - New Event Alerts](https://github.com/MESW-LES-2025/E/issues/39).
 
 **Issues that carried over to next iteration:**
 
