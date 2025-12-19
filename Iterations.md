@@ -92,7 +92,6 @@ https://github.com/user-attachments/assets/e81ddd5d-91a1-4ecf-beac-c2816a14f1c4
 
 **Extra issues done:**
 
-
 ## 04-12-2025 [- Iteration 3](https://github.com/orgs/MESW-LES-2025/projects/5/views/9)
 **Repository Tag: [Iteration 3](https://github.com/MESW-LES-2025/E/releases/tag/Iteration-3)**
 
@@ -157,6 +156,8 @@ No issues carried over to next iteration.
 
 ### Sprint End
 
+<img width="1618" alt="image" src="https://github.com/user-attachments/assets/d2d68a58-fde5-4253-b352-f2cf9894c7f1" />
+
 ### Increment Demonstration
 
 ### Sprint Retrospective
@@ -165,12 +166,16 @@ No issues carried over to next iteration.
 
 Obs: add reasoning to what happened to result in such planned vs effective
 
-**Planned Effort: XXXXX story points**
+**Planned Effort: 21 story points**
 
-**Effective Effort: XXXXX story points**
-
+**Effective Effort: 13 story points**
 
 **Issues that carried over to next iteration:**
 
+* [Issue 41 - Event Change Alerts](https://github.com/MESW-LES-2025/E/issues/41): 4 story points
+* [Issue 110 - Improvements of website design](https://github.com/MESW-LES-2025/E/issues/110): 4 story points
+* [Issue 111 - Ensure all documentation is up to date](https://github.com/MESW-LES-2025/E/issues/111): 4 story points
 
 **Extra issues done:**
+
+* [Issue 39 - New Event Alerts](https://github.com/MESW-LES-2025/E/issues/39): 4 story points
