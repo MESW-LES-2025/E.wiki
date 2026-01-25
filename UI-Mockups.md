@@ -57,5 +57,5 @@ Mockups of the UI webpages.
 
 ### **Organization Page
 
-<img width="1852" height="776" alt="image" src="https://github.com/user-attachments/assets/a35e6d10-3f67-42b7-b911-2e94fc545d3f" />
+<img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/a35e6d10-3f67-42b7-b911-2e94fc545d3f" />
 
