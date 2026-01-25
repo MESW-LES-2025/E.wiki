@@ -59,3 +59,7 @@ Mockups of the UI webpages.
 
 <img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/a35e6d10-3f67-42b7-b911-2e94fc545d3f" />
 
+### **Organization Insights**
+
+<img style="max-width:100%; height:auto;" src="https://github.com/user-attachments/assets/69939596-e3af-4ba5-8543-1af6e3233ca7" />
+
