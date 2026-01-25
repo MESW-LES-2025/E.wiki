@@ -55,3 +55,7 @@ Mockups of the UI webpages.
 
 <img width="866" height="485" alt="524569949-30c6f9d8-6652-4799-8b0f-4f6230abe73b" src="https://github.com/user-attachments/assets/e92f9ea4-5810-4079-9bc2-dca33de54fc0" />
 
+### **Organization Page
+
+<img width="1852" height="776" alt="image" src="https://github.com/user-attachments/assets/a35e6d10-3f67-42b7-b911-2e94fc545d3f" />
+
