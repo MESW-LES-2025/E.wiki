@@ -17,3 +17,6 @@
 - [User Stories](User-Stories)
 - [Epics](Epics)
 - [UI Mockups](UI-Mockups)
+
+## 🦄 **Evaluation**
+- [Peer Evaluation](Individual-Evaluation)
